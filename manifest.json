@@ -1,0 +1,25 @@
+{
+    "short_name": "Marginal",
+    "name": "Marginal — an AI that thinks in the margins",
+    "icons": [
+      {
+        "src": "logo192.png",
+        "type": "image/png",
+        "sizes": "192x192",
+        "purpose": "any maskable"
+      },
+      {
+        "src": "logo512.png",
+        "type": "image/png",
+        "sizes": "512x512",
+        "purpose": "any maskable"
+      }
+    ],
+    "start_url": "./index.html",
+    "id": "./index.html",
+    "background_color": "#f2ede2",
+    "theme_color": "#232019",
+    "display": "standalone",
+    "orientation": "portrait",
+    "categories": ["productivity", "utilities"]
+  }
